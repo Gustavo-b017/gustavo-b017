@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Gustavo Assumção · gusslab.com">
+  <defs>
+    <pattern id="g" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".6" fill="#A5A79B" opacity=".45"/>
+      <circle cx="3" cy="3" r=".4" fill="#A5A79B" opacity=".3"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="280" fill="#E8D2B5"/>
+  <rect width="1200" height="280" fill="url(#g)"/>
+  <rect x="80" y="188" width="96" height="6" fill="#590907"/>
+  <text x="80" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="#590907">Gustavo Assumção</text>
+  <text x="80" y="236" font-family="'Courier New', monospace" font-size="26" fill="#590907">gusslab.com</text>
+</svg>
